@@ -6,6 +6,8 @@ packages:
       - name: build-essential
       - name: diff-so-fancy
       - name: entr
+      - name: ffmpeg
+      - name: fonts-dejavu-core
       - name: gh
       - name: gnupg2
       - name: gpg-agent
@@ -57,6 +59,7 @@ packages:
       - name: devcontainer
       - name: diff-so-fancy
       - name: entr
+      - name: ffmpeg
       - name: fnm
       - name: gh
       - name: go
