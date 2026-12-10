@@ -7,11 +7,18 @@
     "kyle-wenholz@maintainx-skills": true,
     "personal-skills@krw-dotfiles": true,
     "playwright@claude-plugins-official": true,
+    "pstack@cursor-plugins": true,
     "superpowers-lab@superpowers-marketplace": true,
     "superpowers@superpowers-dev": true,
     "superpowers@superpowers-marketplace": true
   },
   "extraKnownMarketplaces": {
+    "cursor-plugins": {
+      "source": {
+        "repo": "cursor/plugins",
+        "source": "github"
+      }
+    },
     "krw-dotfiles": {
       "source": {
         "repo": "krwenholz/dotfiles",
