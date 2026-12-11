@@ -419,7 +419,14 @@ require("lazy").setup({
       },
     },
   },
-}, {})
+}, {
+  performance = {
+    rtp = {
+      -- lazy resets rtp; keep the distro dir that ships the bundled treesitter parsers (markdown, etc.)
+      paths = { "/usr/lib/aarch64-linux-gnu/nvim" },
+    },
+  },
+})
 
 -- [[ Setting options ]]
 -- See `:help vim.o`
